@@ -1,0 +1,40 @@
+@use './variables' as *;
+
+body{
+  font-size: 18px;
+  font-family: $font-body;
+  margin: 0;
+  padding: 0;
+  color: #333;
+  line-height: 1.6;
+  overflow: hidden;
+  height: 100vh;
+  background-color: $background-color;
+}
+
+
+.circle1 {
+  width: 1102px;
+  height: 1102px;
+  border-radius: 50%;
+  border: 1px solid $color-text-secondary;
+  position: absolute;
+  top: 174px;
+  left: 971px;
+  z-index: -3;
+  background: transparent;
+
+}
+
+.circle2 {
+  width: 850px;
+  height: 850px;
+  border-radius: 50%;
+  border: 1px solid $color-text-secondary;
+  position: absolute;
+  top: 540px;
+  left: 1217px;
+  z-index: -3;
+  background: transparent;
+
+}
